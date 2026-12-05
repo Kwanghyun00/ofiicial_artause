@@ -1,5 +1,19 @@
 ﻿# Artause Invitation Hub
 
+**English summary.**
+Artause Invitation Hub is a web platform built for [Artause](https://artause.com), a curation and promotion brand for independent theatre in Korea.
+Small theatre companies post their shows and run free-ticket lottery campaigns.
+Audiences discover shows and enter the lotteries.
+The lottery system is auditable: each draw stores a seed hash, and entries can be weighted and tied to referrals.
+
+- **Stack:** Next.js 15 (App Router), TypeScript, Supabase (PostgreSQL, Row Level Security, Edge Functions), Tailwind CSS, Zod, Vitest
+- **Roles:** audience members, performance partners and administrators, with access enforced by RLS policies
+- **Runs without a backend:** if Supabase is not configured, every query falls back to mock data, so the UI can be previewed with `npm install && npm run dev`
+
+The source is public for reference. It is not released under an open-source license (see [License](#license)).
+
+---
+
 Next.js 기반으로 구축된 Artause 공연 초대권 플랫폼입니다. Supabase를 백엔드로 사용해 공연 정보, 초대권 이벤트를 통합 관리하며, 관객은 공연 정보를 확인하고 초대권 응모 이벤트에 참여할 수 있습니다.
 
 ## 주요 기능
@@ -122,7 +136,7 @@ npm run lint
 npm test
 ```
 
-> ?? `npm run lint` 실행 시 `eslint-plugin-react` 모듈 관련 오류가 발생한다면 `npm install eslint-plugin-react@latest` 후 다시 시도해 주세요.
+> `npm run lint` 실행 시 `eslint-plugin-react` 모듈 관련 오류가 발생한다면 `npm install eslint-plugin-react@latest` 후 다시 시도해 주세요.
 
 ### 주요 개발 패턴
 
@@ -175,6 +189,14 @@ npm test
 
 - **이메일**: contact@artause.kr
 - **문의 시간**: 평일 08:00 ~ 22:00 KST (Quiet Hours 22:00 ~ 08:00)
+
+## License
+
+Copyright (c) 2025–2026 Kwanghyun Kim (Artause). All rights reserved.
+
+이 저장소의 코드는 참고용으로 공개되어 있으며, 오픈소스 라이선스로 배포되지 않습니다. 사용·수정·재배포를 원하시면 contact@artause.kr로 문의해 주세요.
+
+The code is public for reference only. It is not licensed for reuse, modification or redistribution. Contact contact@artause.kr for permission.
 
 ---
 
